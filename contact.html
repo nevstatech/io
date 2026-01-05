@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nevsta Technologies</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <h2>Nevsta Technologies</h2>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services-marketing.html">Marketing</a></li>
+                    <li><a href="services-software.html">Software</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="admin.html" class="admin-link"><i class="fas fa-lock"></i> Admin</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content fade-in">
+                <h1>Get In Touch</h1>
+                <p>Let's discuss how we can help transform your business</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="services-detail contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-card slide-up">
+                    <h2>Send Us a Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-card slide-up" data-delay="0.1s">
+                    <h2>Contact Information</h2>
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>nevstatech@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+92 323 4890774</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Nevsta Technologies, Sector C DHA Phase 1, Islamabad, 18786</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+
+                        <!-- Urgent Contact / Get a Quote -->
+                        <div class="contact-info-item">
+                            <i class="fas fa-bolt"></i>
+                            <div>
+                                <h4>Urgent Project / Get a Quote</h4>
+                                <p>
+                                    Need an urgent project or quick quote?<br>
+                                    Email us directly at <strong>nevstatech@gmail.com</strong><br>
+                                    or mention <strong>“URGENT QUOTE”</strong> in the subject line.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Quote & Book Meeting Section -->
+    <section class="quote-meeting-section">
+        <div class="container">
+            <div class="quote-meeting-grid">
+                <!-- Get a Quote Card -->
+                <div class="quote-card slide-up">
+                    <div class="quote-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h2>Get a Quote</h2>
+                    <p>Get a detailed quote for your project. Fill out the form and we'll get back to you within 24 hours.</p>
+                        <button class="btn btn-primary btn-meeting" id="bookMeetingBtn" onclick="window.open('https://docs.google.com/forms/d/e/1FAIpQLSe9KItxlWqdofaqvyctOgTFvkP3nLmg1FYMwc94Nu7NXTus3Q/viewform?usp=publish-editor', '_blank')">
+                        <i class="fas fa-calendar-alt"></i> Get a Quote
+                    </button>
+                </div>
+
+                <!-- Urgent Meeting Booking Card -->
+                <div class="meeting-card slide-up" data-delay="0.1s">
+                    <div class="meeting-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h2>Book Urgent Meeting</h2>
+                    <p>Need to discuss your project urgently? Book a meeting with our team.</p>
+                    <button class="btn btn-primary btn-meeting" id="bookMeetingBtn" onclick="window.open('https://docs.google.com/forms/d/e/1FAIpQLSe9KItxlWqdofaqvyctOgTFvkP3nLmg1FYMwc94Nu7NXTus3Q/viewform?usp=publish-editor', '_blank')">
+                        <i class="fas fa-calendar-alt"></i> Book Meeting
+                    </button>
+                </div>
+            </div>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Nevsta Technologies</h3>
+                    <p>Leading marketing and software agency delivering innovative solutions for business growth.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services-marketing.html">Marketing Services</a></li>
+                        <li><a href="services-software.html">Software Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">Cloud Solutions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> nevstatech@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +92 323 4890774</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Nevsta Technologies, Sector C DHA Phase 1, Islamabad, 18786</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nevsta Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
+
